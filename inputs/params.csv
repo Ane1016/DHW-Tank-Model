@@ -1,0 +1,11 @@
+param,value,units,description
+V,0.2,m3,Tank volume (0.2 m3 = 200 L)
+rho,1000,kg/m3,Water density
+cp,4180,J/kgK,Water specific heat capacity
+UA,3.0,W/K,Overall heat loss coefficient
+P_el,2400,W,Electric heater nominal power
+T_set,55,degC,Base temperature setpoint
+deadband,4,degC,Temperature hysteresis band
+T_cold,15,degC,Cold inlet water temperature
+T_init,50,degC,Initial tank temperature
+
